@@ -20,7 +20,20 @@ brew install sakshamgupta05/tap/<formula-name>
 
 ## Available Formulae
 
-- (Add your formulae here)
+- cmdvault
+
+
+## How to publish
+
+```bash
+curl -L https://github.com/sakshamgupta05/cmdvault/releases/download/va.b.c/cmdvault-darwin-arm64.tar.gz -o cmdvault-darwin-arm64.tar.gz
+shasum -a 256 cmdvault-darwin-arm64.tar.gz
+
+curl -L https://github.com/sakshamgupta05/cmdvault/releases/download/va.b.c/cmdvault-darwin-amd64.tar.gz -o cmdvault-darwin-amd64.tar.gz
+shasum -a 256 cmdvault-darwin-amd64.tar.gz
+
+# Replace both values in cmdvault.rb file
+```
 
 ## Contributing
 
