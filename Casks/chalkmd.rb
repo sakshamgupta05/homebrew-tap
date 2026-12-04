@@ -10,7 +10,7 @@ cask "chalkmd" do
   homepage "https://chalkmd.sakshamgupta.dev"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "ChalkMD.app"
 
