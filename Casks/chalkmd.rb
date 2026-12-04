@@ -2,7 +2,7 @@ cask "chalkmd" do
   arch arm: "arm64"
 
   version "0.1.0"
-  sha256 "2247a75ccf48e6d58e896205cbf0cc8f65313c9ae67f90926d9020fee89a8591"
+  sha256 "53041bb29c359ef73e560c78c5f74c91df0f0983aae9c8aaa95fdd446248408f"
 
   url "https://chalkmd.sakshamgupta.dev/downloads/ChalkMD-#{version}-#{arch}.dmg"
   name "ChalkMD"
@@ -15,17 +15,9 @@ cask "chalkmd" do
   app "ChalkMD.app"
 
   zap trash: [
-    "~/Library/Application Support/dev.sakshamgupta.chalkmd",
-    "~/Library/Caches/dev.sakshamgupta.chalkmd",
-    "~/Library/Preferences/dev.sakshamgupta.chalkmd.plist",
-    "~/Library/Saved Application State/dev.sakshamgupta.chalkmd.savedState",
+    "~/Library/Application Support/app.chalkmd.desktop",
+    "~/Library/Caches/app.chalkmd.desktop",
+    "~/Library/Preferences/app.chalkmd.desktop.plist",
+    "~/Library/Saved Application State/app.chalkmd.desktop.savedState",
   ]
-
-  caveats <<~EOS
-    ChalkMD is currently in public beta and not yet Apple-notarized.
-    If macOS Gatekeeper blocks the first launch, install with:
-      brew install --cask --no-quarantine sakshamgupta05/tap/chalkmd
-    or remove quarantine after installing:
-      xattr -dr com.apple.quarantine /Applications/ChalkMD.app
-  EOS
 end

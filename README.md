@@ -26,10 +26,10 @@ brew install sakshamgupta05/tap/<formula-name>
 
 - chalkmd
 
-Install ChalkMD (macOS Apple Silicon, public beta):
+Install ChalkMD (macOS Apple Silicon):
 
 ```bash
-brew install --cask --no-quarantine sakshamgupta05/tap/chalkmd
+brew install --cask sakshamgupta05/tap/chalkmd
 ```
 
 
