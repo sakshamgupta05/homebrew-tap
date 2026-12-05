@@ -1,6 +1,6 @@
 cask "chalkmd" do
-  version "0.1.3"
-  sha256 "f9da1e4740eddedac831b5854897e6ea7e6bb5d02b2abccdfbc9fb88f2a45397"
+  version "0.1.4"
+  sha256 "731f2b0cc91ea3ed2472dbbe261b2904a57c2129e96031331e4f082c3c41d40b"
 
   url "https://chalkmd.sakshamgupta.dev/downloads/ChalkMD_#{version}_aarch64.dmg"
   name "ChalkMD"
